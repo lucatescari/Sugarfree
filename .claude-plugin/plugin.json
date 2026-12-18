@@ -1,0 +1,10 @@
+{
+  "name": "sugarfree",
+  "description": "A lean, stack-agnostic workflow for Claude Code. Sizes every request: small work just gets done, medium gets a short plan, large gets a spec, a plan, a build and one review. Work is only done when lint and tests prove it.",
+  "version": "0.1.0",
+  "author": { "name": "Luca Tescari" },
+  "homepage": "https://github.com/lucatescari/Sugarfree",
+  "repository": "https://github.com/lucatescari/Sugarfree",
+  "license": "MIT",
+  "keywords": ["workflow", "process", "planning", "testing", "hooks"]
+}

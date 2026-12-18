@@ -1,0 +1,12 @@
+{
+  "name": "sugarfree",
+  "description": "Superpowers, sugar-free: a lean, stack-agnostic workflow for Claude Code.",
+  "owner": { "name": "Luca Tescari" },
+  "plugins": [
+    {
+      "name": "sugarfree",
+      "source": "./",
+      "description": "A lean, stack-agnostic workflow for Claude Code. Sizes every request and proves the work with the project's own lint and tests."
+    }
+  ]
+}

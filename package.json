@@ -1,0 +1,5 @@
+{
+  "name": "sugarfree",
+  "private": true,
+  "scripts": { "test": "node --test" }
+}
